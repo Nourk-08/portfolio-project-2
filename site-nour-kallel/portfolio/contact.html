@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Nour Kallel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">Nour Kallel</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+      <ul><li><a href="index.html">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="competences.html">Compétences</a></li><li><a href="stages.html">Stages</a></li><li><a href="evenements.html">Certifications</a></li><li><a href="projets.html">Matières & projets</a></li><li><a href="passions.html">Passions</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="temoignage.html">IIT</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul>
+    </nav>
+  </header>
+
+  <main>
+    <header class="titre-page">
+      <h1>Contact</h1>
+      <p>Écrivez-moi, je vous répondrai avec plaisir.</p>
+    </header>
+<section>
+<h2>Envoyer un e-mail</h2>
+<form id="contact" class="formulaire" action="mailto:nkallel04@gmail.com" method="post" enctype="text/plain">
+  <label for="nom">Nom complet</label>
+  <input type="text" id="nom" name="nom" required>
+  <label for="email">Votre e-mail</label>
+  <input type="email" id="email" name="email" required>
+  <label for="sujet">Sujet</label>
+  <input type="text" id="sujet" name="sujet" required>
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="6" required></textarea>
+  <button class="bouton" type="submit">Préparer l'e-mail</button>
+  <p id="statut" role="status"></p>
+</form>
+</section>
+<aside class="carte large">
+  <h2>Mes coordonnées</h2>
+  <address>Sfax, Tunisie<br><a href="mailto:nkallel04@gmail.com">nkallel04@gmail.com</a></address>
+</aside>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="annee">2026</span> Nour Kallel. Projet de Programmation Web I.</p>
+    <p><a href="https://github.com/Nourk-08" target="_blank" rel="noopener">GitHub</a> ·
+       <a href="https://www.linkedin.com/in/nour-kallel-7682a0319" target="_blank" rel="noopener">LinkedIn</a> ·
+       <a href="mailto:nkallel04@gmail.com">E-mail</a></p>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

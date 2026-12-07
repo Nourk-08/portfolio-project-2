@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz : les bases du web | Nour Kallel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">Nour Kallel</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+      <ul><li><a href="index.html">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="competences.html">Compétences</a></li><li><a href="stages.html">Stages</a></li><li><a href="evenements.html">Certifications</a></li><li><a href="projets.html">Matières & projets</a></li><li><a href="passions.html">Passions</a></li><li><a href="quiz.html" aria-current="page">Quiz</a></li><li><a href="temoignage.html">IIT</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+  </header>
+
+  <main>
+    <header class="titre-page">
+      <h1>Quiz : les bases du web</h1>
+      <p>12 questions sur HTML, CSS et JavaScript. Une seule réponse est correcte à chaque fois.</p>
+    </header>
+<section>
+<h2>À vous de jouer</h2>
+<form id="quiz">
+  <div id="questions"></div>
+  <p class="boutons"><button class="bouton" type="submit">Valider mes réponses</button> <button class="bouton clair" type="reset">Recommencer</button></p>
+</form>
+<noscript><p>Activez JavaScript pour afficher le quiz.</p></noscript>
+</section>
+<section id="resultat" aria-live="polite" hidden>
+  <h2>Votre note</h2>
+  <p id="note" class="note"></p>
+  <h3>Réponses correctes</h3>
+  <ol id="corrige"></ol>
+</section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="annee">2026</span> Nour Kallel. Projet de Programmation Web I.</p>
+    <p><a href="https://github.com/Nourk-08" target="_blank" rel="noopener">GitHub</a> ·
+       <a href="https://www.linkedin.com/in/nour-kallel-7682a0319" target="_blank" rel="noopener">LinkedIn</a> ·
+       <a href="mailto:nkallel04@gmail.com">E-mail</a></p>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
